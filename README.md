@@ -9,6 +9,8 @@
 | [BwLegacyCombat](BwLegacyCombat/) | BedWars 子服的旧版近战机制 | Spigot 1.12.2 |
 | [ShengGalaMetadata](ShengGalaMetadata/) | 自定义 BungeeCord 服列表、客户端品牌和版本命令权限 | BungeeCord |
 | [Minigames](Minigames/) | TNT Run、密室杀手及其房间和每日轮换 | Spigot 1.12.2、SpigotMasterGAL、Multiverse-Core 2.5.0 |
+| [对立酱](DuiliSauce/README.md) | 食物、知识之书、Java 与基岩资源包 | Spigot 26.2 |
+| [JEI Recipe Bridge for Spigot](JEIRecipeBridge-Spigot/README.md) | 用客户端通道同步服务器配方 | Spigot 26.2、可选 ViaVersion |
 
 ## 构建和安装服务端插件
 

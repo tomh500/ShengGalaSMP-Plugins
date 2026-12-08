@@ -1,0 +1,13 @@
+name: DuiliSauce
+version: 0.1.1
+main: top.luotiany1.duilisauce.DuiliSauce
+api-version: '26.2'
+description: 对立酱食物和配方
+commands:
+  duilisauce:
+    description: 查看对立酱的配方或领取知识之书
+    usage: /duilisauce [recipe|book|give]
+permissions:
+  duilisauce.give:
+    description: 领取对立酱成品
+    default: op
