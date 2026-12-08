@@ -1,0 +1,4 @@
+resource-pack:
+  # The exact Java ZIP built with this plugin must be available at this URL.
+  url: ''
+  required: true
